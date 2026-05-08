@@ -1,0 +1,10 @@
+body{
+    background-color: #1180a1;
+}
+
+.cabecalho{
+background-color: #a59d9dd8;
+padding: 50px;
+display: flex;
+justify-content: space-around;
+} 
